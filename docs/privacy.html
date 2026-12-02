@@ -1,145 +1,138 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hans">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lovune · 念在 Privacy Policy</title>
-  <meta name="description" content="Privacy policy for Lovune · 念在, a local-first iOS app for important dates and personal notes.">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
+  <title>Lovune · 念在隐私政策 | Privacy Policy</title>
+  <style>
+:root { color-scheme: light dark; --paper:#fff; --ink:#242624; --muted:#606660; --rule:#dce1dc; --link:#245e4c; }
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif; font-size:16px; line-height:1.75; }
+main { max-width:48rem; margin:0 auto; padding:28px 24px 48px; }
+nav { display:flex; flex-wrap:wrap; gap:10px 22px; padding-bottom:18px; border-bottom:1px solid var(--rule); font-size:.94rem; }
+a { color:var(--link); text-underline-offset:3px; overflow-wrap:anywhere; }
+a:focus-visible { outline:3px solid var(--link); outline-offset:4px; border-radius:2px; }
+h1 { font-size:clamp(1.7rem,5vw,2.1rem); line-height:1.3; margin:26px 0 10px; }
+h2 { font-size:1.2rem; line-height:1.5; margin:28px 0 8px; }
+h3 { font-size:1.12rem; line-height:1.5; margin:26px 0 8px; }
+p { margin:10px 0; overflow-wrap:anywhere; }
+li { margin:7px 0; overflow-wrap:anywhere; }
+ul { padding-left:1.4rem; }
+.meta { color:var(--muted); font-size:.88rem; }
+.intro { font-size:1.04rem; }
+.language { border-top:1px solid var(--rule); margin-top:40px; padding-top:12px; }
+.language > h2 { font-size:1.7rem; }
+footer { margin-top:38px; border-top:1px solid var(--rule); padding-top:16px; font-size:.9rem; color:var(--muted); }
+.skip { position:absolute; left:24px; top:-80px; background:var(--paper); padding:8px; }
+.skip:focus { top:4px; }
+@media(max-width:480px) { main { padding:20px 18px 36px; } nav { gap:8px 18px; } }
+@media(prefers-color-scheme:dark) { :root { --paper:#171c19; --ink:#e5ece6; --muted:#b2bcb4; --rule:#3b463e; --link:#a4d7c0; } }
+@media print { main { max-width:none; } nav,.skip { display:none; } h2,h3 { break-after:avoid; } }
+</style>
 </head>
-<body>
-  <nav aria-label="Site">
-    <a href="index.html">Home</a>
-    <a href="privacy.html" aria-current="page">Privacy Policy</a>
-    <a href="support.html">Support</a>
-  </nav>
-
-  <p class="brand">Lovune · 念在</p>
-  <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: <time datetime="2026-10-26">October 26, 2026</time><br>
-  Developer: ANG LI (individual)<br>
-  Formerly Dayminder. The iOS bundle identifier may still be <code>com.dayminder.app</code>.<br>
-  Contact: <a href="https://github.com/leon0609/dayminder-legal/issues">GitHub Issues</a> (no support email is published)</p>
-
-  <p>Lovune · 念在 (“the app”) is a local-first iOS app for remembering important dates and keeping personal notes. This policy describes how information is handled in the app. “We” means ANG LI, the individual developer of the app.</p>
-
-  <h2>Summary</h2>
-  <ul>
-    <li>No account or login is required.</li>
-    <li>The app prefers to keep your dates, notes, and photos on your device.</li>
-    <li>We do not operate servers that receive your dates, notes, or photos.</li>
-    <li>We do not send your dates, notes, or photos to third-party AI services.</li>
-    <li>We do not use third-party analytics or advertising SDKs.</li>
-    <li>We do not track you across apps or websites.</li>
-    <li>We do not sell your data.</li>
-  </ul>
-
-  <h2>Information stored on your device</h2>
-  <p>The app stores the following on your iPhone so it can provide its features:</p>
-  <ul>
-    <li><strong>Events, notes, and settings</strong> — titles, dates, categories, notes, reminders, and preferences you enter.</li>
-    <li><strong>Photos you attach</strong> — when you choose to add a photo, you pick images with the system photo picker. Copies and thumbnails are saved in the app’s storage on your device. The app does not scan your photo library when you open it.</li>
-    <li><strong>Widget display data</strong> — a small snapshot shared on your device between the app and its Home Screen widget through Apple’s App Group (<code>group.com.dayminder.app</code>). It contains display fields for countdowns (for example an event title and a day count), not your full set of notes.</li>
-    <li><strong>Pro status cache</strong> — whether a Pro purchase is active may be cached on the device so the app can respect that status offline. The product identifier may still be <code>com.dayminder.app.pro</code>.</li>
-  </ul>
-
-  <h2>Optional iCloud and device backup</h2>
-  <p>Your entries stay on your iPhone unless you use an Apple feature that you control.</p>
-  <ul>
-    <li><strong>Device backup.</strong> If you turn on a device backup, such as iCloud Backup, Apple may include this app’s on-device data in that backup. The backup follows your Apple ID and Apple’s settings. We do not receive it.</li>
-    <li><strong>Optional iCloud.</strong> iCloud sync is optional and stays off unless you turn it on. You can use the app without it. If you enable it, the data included in that sync is stored in your personal iCloud account so your own devices can stay in step. We do not run a separate cloud for your journal. Turning it off stops further sync. It does not, by itself, erase copies already on your other devices or in backups you control.</li>
-  </ul>
-  <p>This policy does not add an encryption promise beyond what Apple provides for on-device storage and for iCloud.</p>
-
-  <h2>What we do not receive</h2>
-  <p>We do not require your name, email address, or phone number. We do not receive your contacts, calendar, location, or health data on servers we operate. We do not collect device advertising identifiers. We do not receive your payment card number; purchases are processed by Apple.</p>
-
-  <h2>Permissions</h2>
-  <p>The app asks for a system permission when you take an action that needs it, not simply because you opened the app. You can decline. You can change these choices later in iOS Settings.</p>
-  <ul>
-    <li><strong>Photos</strong> — requested when you choose to add a photo, not at launch.</li>
-    <li><strong>Notifications</strong> — requested when you turn on a reminder for an event. You can leave reminders off and not be asked.</li>
-    <li><strong>Any other system permission</strong> — requested only when you use a feature that needs it.</li>
-  </ul>
-
-  <h2>Purchases</h2>
-  <p>Lovune Pro, if you buy it, is a one-time in-app purchase processed by Apple StoreKit. The product identifier may still be <code>com.dayminder.app.pro</code>. Apple handles payment and receipt validation. Restore Purchases uses Apple’s purchase APIs and restores purchase status only. It does not restore your notes or photos. We do not store your payment details.</p>
-
-  <h2>Data sharing</h2>
-  <p>We do not sell your data, and we do not share it with advertisers or other app developers. Your dates, notes, and photos stay on your device, apart from the on-device widget snapshot described above and, only if you turn it on, iCloud under your own Apple ID.</p>
-
-  <h2>Children</h2>
-  <p>Lovune · 念在 is not directed at children under 13. We do not knowingly collect personal information from children.</p>
-
-  <h2>Changes</h2>
-  <p>We may update this policy from time to time. The “Last updated” date at the top will change when we do.</p>
-
-  <h2>Questions</h2>
-  <p>This site does not publish a support email. Please open an issue on <a href="https://github.com/leon0609/dayminder-legal/issues">GitHub</a>. See also the <a href="support.html">Support</a> page.</p>
-
-  <hr>
-
-  <div class="zh" lang="zh-Hans">
-    <p class="brand">Lovune · 念在</p>
-    <h1>隐私政策</h1>
-    <p class="meta">最后更新：<time datetime="2026-10-26">2026 年 10 月 26 日</time><br>
-    开发者：ANG LI（个人）<br>
-    曾用名 Dayminder。iOS 套装 ID 可能仍为 <code>com.dayminder.app</code>。<br>
-    联系方式：<a href="https://github.com/leon0609/dayminder-legal/issues">GitHub Issues</a>（本站不公布支持邮箱）</p>
-
-    <p>Lovune · 念在是一款在设备本地运行的 iOS 应用，用于记住重要日期并保存个人笔记。本政策说明应用如何处理相关信息。文中“我们”指本应用的个人开发者 ANG LI。</p>
-
-    <h2>概要</h2>
-    <ul>
-      <li>无需注册或登录。</li>
-      <li>应用优先把日期、笔记和照片保存在你的设备上。</li>
-      <li>我们不运营接收你的日期、笔记或照片的服务器。</li>
-      <li>我们不会把你的日期、笔记或照片发送到第三方 AI 服务。</li>
-      <li>不使用第三方分析或广告 SDK，也不进行跨应用或跨网站跟踪。</li>
-      <li>我们不出售你的数据。</li>
-    </ul>
-
-    <h2>保存在设备上的信息</h2>
-    <ul>
-      <li><strong>事件、笔记与设置</strong>：你输入的标题、日期、分类、笔记、提醒和偏好。</li>
-      <li><strong>你添加的照片</strong>：在你选择添加照片时，通过系统照片选择器选取。副本与缩略图保存在设备上的应用存储中。打开应用时不会扫描整个照片图库。</li>
-      <li><strong>小组件显示数据</strong>：应用与主屏幕小组件通过 Apple 的 App Group（<code>group.com.dayminder.app</code>）在本机共享一份精简快照，只含倒计时展示所需字段（例如事件标题和天数），不是你的全部笔记。</li>
-      <li><strong>Pro 状态缓存</strong>：是否已购买 Pro 可能缓存在设备上，以便离线时仍能识别该状态。产品标识可能仍为 <code>com.dayminder.app.pro</code>。</li>
-    </ul>
-
-    <h2>可选 iCloud 与设备备份</h2>
-    <p>除非你使用由自己控制的 Apple 功能，记录会留在 iPhone 上。</p>
-    <ul>
-      <li><strong>设备备份。</strong>若你开启设备备份（例如 iCloud 备份），Apple 可能把本应用在设备上的数据纳入该备份。备份遵循你的 Apple ID 与 Apple 的设置。我们不会收到这份备份。</li>
-      <li><strong>可选 iCloud。</strong>iCloud 同步是可选的，在你打开之前保持关闭。不开启也可以使用应用。若你开启，纳入同步的数据会存放在你个人的 iCloud 账户中，以便你自己的设备保持一致。我们不为日记另建一套云服务。关闭后会停止继续同步，但不会因此自动删除已经存在于你其他设备或你所控制的备份中的副本。</li>
-    </ul>
-    <p>除 Apple 对设备存储和 iCloud 所提供的保护外，本政策不另作加密承诺。</p>
-
-    <h2>我们不会收到的信息</h2>
-    <p>我们不要求你提供姓名、电子邮箱或电话号码。我们不会在自有服务器上接收你的通讯录、日历、位置或健康数据。我们不收集设备广告标识符。我们不会收到你的支付卡号；购买由 Apple 处理。</p>
-
-    <h2>权限</h2>
-    <p>只有在你做出需要某项系统权限的操作时，应用才会请求该权限，而不是仅因为打开了应用。你可以拒绝，也可以稍后在 iOS 设置中更改。</p>
-    <ul>
-      <li><strong>照片</strong>：在你选择添加照片时请求，启动时不请求。</li>
-      <li><strong>通知</strong>：在你为某个事件打开提醒时请求。提醒保持关闭时，不会因此弹出请求。</li>
-      <li><strong>其他系统权限</strong>：仅在你使用需要该权限的功能时请求。</li>
-    </ul>
-
-    <h2>购买</h2>
-    <p>若你购买 Lovune Pro，它是由 Apple StoreKit 处理的一次性内购。产品标识可能仍为 <code>com.dayminder.app.pro</code>。支付与收据校验由 Apple 完成。恢复购买只通过 Apple 的购买接口恢复购买状态，不会恢复笔记或照片。我们不保存你的支付信息。</p>
-
-    <h2>数据共享</h2>
-    <p>我们不出售你的数据，也不将其分享给广告商或其他应用开发者。日期、笔记和照片保存在你的设备上；除此之外，只有上文所述的本机小组件快照，以及仅在你主动打开时、通过你自己的 Apple ID 使用的 iCloud。</p>
-
-    <h2>儿童</h2>
-    <p>Lovune · 念在并非面向 13 岁以下儿童。我们不会故意收集儿童的个人信息。</p>
-
-    <h2>政策变更</h2>
-    <p>我们可能会更新本政策。更新时，页首的“最后更新”日期会随之改变。</p>
-
-    <h2>问题</h2>
-    <p>本站不公布支持邮箱。请在 <a href="https://github.com/leon0609/dayminder-legal/issues">GitHub</a> 提交 Issue。也可参阅<a href="support.html">支持</a>页面。</p>
-  </div>
+<body data-page="privacy">
+<a class="skip" href="#content">跳到正文 / Skip to content</a>
+<main id="content">
+<nav aria-label="页面与语言 / Pages and languages">
+  <a href="support.html">支持 / Support</a>
+  <a href="privacy.html" aria-current="page">隐私 / Privacy</a>
+  <a href="terms.html">使用条款 / Terms</a>
+  <a href="#chinese" lang="zh-Hans">中文</a>
+  <a href="#english" lang="en">English</a>
+</nav>
+<article id="chinese" lang="zh-Hans">
+  <h1>Lovune · 念在隐私政策</h1>
+  <p class="meta">生效与更新日期：2026 年 11 月 26 日</p>
+  <p class="intro">Lovune（早期名称 Dayminder）帮助你保存重要日子、照片和文字记录。本隐私政策说明应用如何处理你的内容，以及你可以随时作出的隐私选择。</p>
+  <section><h2>默认保存在本机</h2>
+<p>使用本地记录不需要注册 Lovune 账户，也没有由 Lovune 运营的用户数据服务器。日期、标题、笔记、提醒偏好、已确认的地点和人物文字等内容保存在设备上的应用数据中；你添加的照片会保存相应的本机副本和缩略图。</p>
+<p>草稿也是本机数据。选入截图后，应用会保存可恢复草稿；部分编辑流程会自动保存草稿。因此，最终按下“保存”之前，选入的内容也可能已经写入本机。已保存记录、草稿和等待继续整理的来源是不同状态。</p>
+</section>
+<section><h2>照片、系统建议和主动分享</h2>
+<p>普通选图由你通过系统界面选择。在你使用里程碑找图等功能并授予照片权限后，应用会在授权范围内按日期等条件查询照片及已有元数据；有限照片授权只允许访问系统允许的范围。拍照功能使用相机权限。我们不会把“选图”描述为已具备整库图片语义理解。</p>
+<p>你从其他应用主动分享的文字、链接或图片会作为待继续整理的来源进入 Lovune；这不授予 Lovune 读取那些应用全部历史内容的权限。系统日记建议（Journaling Suggestions）由 Apple 管理，应用仅接收你主动选中的建议所交付的素材；你可以在系统隐私设置中管理建议来源。系统日记建议与下述设备端文字模型不是同一项功能。</p>
+</section>
+<section><h2>截图识字和设备端文字建议</h2>
+<p>选择截图后，应用会在本机识别其中的文字并解析可能的时间信息。进入适用的截图或来源复核流程时，如果系统模型可用，应用也可能自动请求设备端文字建议，不需要再点一次单独的“AI”按钮。提供给设备端模型的内容可包括交付的文字、已填标题或地点，以及受限的相关记录文字。你可以复核、修改或不采用建议；是否采用建议与是否开始处理内容是两件事。</p>
+<p>当前接入的是设备端 SystemLanguageModel 文字路径，不向该模型交付图片字节，也未接入第三方云模型生成。Apple Intelligence 是否可用取决于设备、系统、地区、语言和模型状态；没有模型时仍可完整使用普通文字和照片记录。</p>
+</section>
+<section><h2>日历、提醒事项、通讯录和订阅日历</h2>
+<p>只有你选择相应导入或连接功能时，应用才请求日历、提醒事项或通讯录权限，不在应用启动时请求这些权限。启用通讯录生日功能后，应用读取姓名和生日来维护派生的日期记录；保持启用且权限允许时，回到相关页面或回到前台也会继续同步。应用不修改你的通讯录，关联匹配使用单向标识而不是保留原始联系人标识；派生日期仍会包含你可读的姓名。</p>
+<p>如果你主动添加订阅日历的网址，应用会向该日历源请求内容；后续刷新也会联系该来源。该服务会收到正常网络请求所需的信息，例如 IP 地址。只有订阅和刷新相关请求发送到该来源，应用不会将你的记录上传给它。</p>
+</section>
+<section><h2>地点建议与 Apple 地名服务</h2>
+<p>地点可以手动填写，也可以由照片已有的位置元数据提供建议。Lovune 不请求设备实时定位权限。在构建照片地点候选时，Apple 的地理编码服务可能收到照片坐标以查询地名；这可能发生在你确认是否保存该地点之前。查询地名与最终将地点写入记录是不同步骤。</p>
+</section>
+<section><h2>可选 iCloud 同步与设备备份</h2>
+<p>私有 iCloud 同步默认关闭，需要 Lovune Pro 权益（包括年付订阅、买断版或既有 Pro 购买）。你开启后，已保存的日期、记录、相关元数据和照片会通过你的 Apple 私有 iCloud 数据库在设备间同步。草稿、未整理来源及本机照片标识符不属于这条记录同步路径。同步运行同时受 Apple 账户、网络和系统状态影响。</p>
+<p>Apple 的设备备份是另一项机制，由你的系统备份设置决定。关闭同步、删除记录和撤销某项权限是不同操作；自行保存的导出文件或已分享副本不会因此自动收回。</p>
+</section>
+<section><h2>提醒、小组件、Apple Watch 与分享</h2>
+<p>重要日子的通知由你设置，并受系统通知权限控制。应用内回望和首页建议另有控制；隐藏推荐不会删除已经保存的记录。Apple 系统日记建议及其通知在系统设置中单独管理。</p>
+<p>小组件通过本机共享容器（App Group）读取显示所需的精简数据与主题/语言偏好；你使用配对 Apple Watch 功能时，相关显示或快速记录交接数据会在配对设备间传递。应用锁定和敏感显示设置用于限制界面展示。</p>
+<p>导出或分享由你选择目标。导出备份中的照片需主动勾选“Include photos”；你交给其他应用、文件位置或收件人的内容，随后由相应目标处理。恢复购买只恢复 Apple 购买权益，不会代替记录备份恢复。</p>
+</section>
+<section><h2>诊断、日志和支持联系</h2>
+<p>应用可生成用于排查问题的技术诊断，例如应用版本、系统和设备型号、界面偏好及功能状态。你主动打开反馈邮件时，诊断摘要会预填到邮件正文中；你也可以主动复制诊断到剪贴板。发送前请检查内容，只提供定位问题所需的信息，不必附上日记原文或照片。</p>
+<p>调试日志辅助工具会按预设模式遮盖部分照片标识、坐标和姓名字段。你主动发出的支持邮件会由邮件服务和收件方处理，与本机日记存储相互独立。联系地址：<a href="mailto:support@dayminder.app">support@dayminder.app</a>。</p>
+</section>
+<section><h2>不追踪、不出售数据与儿童隐私</h2>
+<p>我们不出售你的数据、不将其用于广告，也不进行跨应用或跨网站追踪，应用内未集成第三方广告或分析追踪 SDK。Lovune 并非面向 13 岁以下儿童，我们不会故意收集儿童的个人信息。</p>
+</section>
+<section><h2>购买、内容管理与政策更新</h2>
+<p>基础记录功能（无限重要日子、图文记录、本地 ZIP 导出备份及首个共享回忆册）保持免费。Lovune Pro 可通过 Apple 应用内购买以自动续期年付订阅（含 7 天免费试用，面向符合条件的账户）或一次性买断方式解锁；既有 <code>com.dayminder.app.pro</code> 购买用户自动继承全部 Pro 权益，并可通过“恢复购买”核验。Apple 处理全部交易、扣费、续订与退款，Lovune 不接收你的支付卡号。</p>
+<p>你可以随时编辑或删除应用内记录、调整建议与提醒、管理系统权限，并自行保管或删除导出文件。若相关数据存在于你的 iCloud 同步设备、系统备份或已导出副本中，请按需要一并清理。</p>
+<p>当应用功能或适用要求发生变化时，我们会更新本隐私政策并在本页标注最新更新日期。使用条款请参阅 <a href="terms.html">使用条款 / Terms</a>，使用帮助请参阅 <a href="support.html">支持页 / Support</a>。</p>
+</section>
+</article>
+<article class="language" id="english" lang="en">
+  <h2>Lovune Privacy Policy</h2>
+  <p class="meta">Effective &amp; updated: November 26, 2026</p>
+  <p class="intro">Lovune, previously named Dayminder, helps you keep important dates, photos and written entries. This Privacy Policy explains how these features handle your content and the privacy choices available to you.</p>
+  <section><h3>Stored on your device by default</h3>
+<p>Local recording does not require a Lovune account, and there is no Lovune-operated server storing your personal journal. Dates, titles, notes, reminder preferences and confirmed place or people text are stored in the app’s data on your device. Photos you add have local copies and thumbnails.</p>
+<p>Drafts are also local data. Selecting a screenshot creates a recoverable draft, and some editing flows save drafts automatically. Selected content may therefore be written to the device before you press the final Save action. Saved entries, drafts and sources awaiting review are separate states.</p>
+</section>
+<section><h3>Photos, system suggestions and content you share</h3>
+<p>For ordinary photo selection, you choose images through system interfaces. If you use features such as milestone photo lookup and grant photo access, the app can query photos and existing metadata within the permitted scope, including by date. Limited access is restricted to the photos allowed by the system. Taking a photo requires camera permission. Photo selection does not mean the app scans or semantically indexes your entire library.</p>
+<p>Text, links or images you actively share from another app enter Lovune as sources to continue reviewing. This does not grant access to that app’s complete history. Apple manages Journaling Suggestions, and Lovune receives material only from suggestions you actively select. You can manage suggestion categories in system privacy settings. Journaling Suggestions is separate from the on-device text model described below.</p>
+</section>
+<section><h3>Screenshot text recognition and on-device suggestions</h3>
+<p>After you choose a screenshot, the app recognizes its text on the device and parses possible time information. In applicable screenshot or source-review flows, the app may also request on-device text suggestions automatically when the system model is available; a separate AI button is not required. Input to the on-device model can include the text you supplied, an entered title or place and a limited amount of related-entry text. You can review, edit or decline any suggestion. Accepting a suggestion is separate from starting the processing.</p>
+<p>The current integration uses the on-device SystemLanguageModel text path. It does not send image bytes to that model or use a third-party cloud generation model. Apple Intelligence availability depends on the device, operating system, region, language and model readiness. Ordinary text and photo recording remain available without the model.</p>
+</section>
+<section><h3>Calendar, Reminders, Contacts and calendar subscriptions</h3>
+<p>The app requests Calendar, Reminders or Contacts access only when you choose the relevant import or connection feature, never at launch. After you enable contact birthdays, it reads names and birthday components to maintain derived date records. While the feature remains enabled and permission is available, returning to the relevant screen or foreground continues synchronization. The app does not modify your contacts. It uses a one-way identifier for matching instead of retaining the raw contact identifier; the derived dates still contain readable names.</p>
+<p>If you add a calendar subscription URL, the app requests content from that calendar source, including on later refreshes. That service receives information normally involved in a network request, such as your IP address. This connection is used solely to fetch the subscribed calendar; it does not upload your journal to that source.</p>
+</section>
+<section><h3>Place suggestions and Apple’s geocoding service</h3>
+<p>You can enter a place yourself or use a suggestion derived from existing photo-location metadata. Lovune does not request live device-location permission. While preparing photo-context candidates, Apple’s geocoding service may receive photo coordinates to resolve a place name. This can happen before you confirm whether to save that place. Looking up the name and writing the place into an entry are separate steps.</p>
+</section>
+<section><h3>Optional iCloud sync and device backups</h3>
+<p>Private iCloud sync is off by default and requires a Lovune Pro entitlement (Annual subscription, Lifetime purchase, or existing Pro purchase). If you enable it, saved dates, entries, related metadata and photos sync through your private Apple iCloud database across your devices. Drafts, unresolved sources and local Photos identifiers are not part of this entry-sync path. Sync also depends on your Apple Account, network and system state.</p>
+<p>Apple device backup is a separate mechanism controlled by your system backup settings. Turning sync off, deleting an entry and revoking a permission are separate actions; they do not automatically recall files you exported or copies you shared.</p>
+</section>
+<section><h3>Reminders, widgets, Apple Watch and sharing</h3>
+<p>You configure important-date notifications, subject to system notification permission. In-app resurfacing and Home suggestions have separate controls. Hiding a recommendation does not delete a saved entry. Apple separately manages Journaling Suggestions and its notifications in iOS Settings.</p>
+<p>Widgets read limited display data and theme/language preferences through a shared local App Group container on your device. When you use paired Apple Watch features, the necessary display or quick-record handoff data moves between paired devices. App Lock and sensitive-display settings limit on-screen presentation.</p>
+<p>You choose where to export or share content. Including photos in a backup requires selecting Include photos. Content you pass to another app, file location or recipient is handled by that destination. Restore Purchases restores Apple purchase entitlements, not your journal backup.</p>
+</section>
+<section><h3>Diagnostics, logs and support</h3>
+<p>The app can create technical diagnostics such as its version, operating system and device model, interface preferences and feature status. When you initiate a feedback email, a diagnostic summary may be pre-filled into the message; you can also choose to copy diagnostics to the clipboard. Review what you send and provide only what is needed to explain the problem. You do not need to include journal text or photos.</p>
+<p>Debug logging helpers redact predefined photo identifiers, coordinates and name fields. Any support email you choose to send is handled by the mail service and recipient, separately from local journal storage. Contact: <a href="mailto:support@dayminder.app">support@dayminder.app</a>.</p>
+</section>
+<section><h3>No tracking, no data sales and children’s privacy</h3>
+<p>We do not sell your data, use it for advertising, or track you across apps or websites. Lovune does not include third-party advertising or analytics tracking SDKs. Lovune is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+</section>
+<section><h3>Purchases, managing content and policy updates</h3>
+<p>Core local features (unlimited important dates, written and photo entries, local ZIP backups and your first shared Memory Book) remain free. Lovune Pro is available through Apple In-App Purchase as an auto-renewable Annual subscription (with a 7-day free trial for eligible accounts) or a one-time Lifetime purchase. Existing <code>com.dayminder.app.pro</code> owners automatically inherit every Pro capability and can verify access through Restore Purchases. Apple handles all transactions, billing, renewals and refunds; Lovune does not receive payment card numbers.</p>
+<p>You can edit or delete app entries, adjust suggestions and reminders, manage system permissions and keep or delete exported files at any time. Remember to manage separate copies stored in system backups, synced devices or external destinations you chose.</p>
+<p>We may update this Privacy Policy when app features or applicable requirements change, and we will revise the effective date above. See <a href="terms.html">Terms of Use</a> for subscription and usage terms, or <a href="support.html">Support</a> for help.</p>
+</section>
+</article>
+<footer><a href="support.html">支持 / Support</a> · <a href="privacy.html">隐私 / Privacy</a> · <a href="terms.html">使用条款 / Terms</a> · <a href="mailto:support@dayminder.app">support@dayminder.app</a></footer>
+</main>
 </body>
 </html>
